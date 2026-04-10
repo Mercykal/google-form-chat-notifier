@@ -1,6 +1,6 @@
 # 📬 Google Form → Google Chat Notifier
 
-A lightweight, **plug-and-play** Google Apps Script that sends an instant **Google Chat notification** whenever someone submits a Google Form — with zero code changes required for your specific form.
+A lightweight, **plug-and-play** Google Apps Script that sends an instant **Google Chat notification** whenever someone submits a Google Form  with zero code changes required for your specific form.
 
 Works for any form: customer feedback, employee onboarding, support tickets, event registrations, deployment requests, and more.
 
@@ -137,7 +137,7 @@ Go to **Project Settings → Script Properties** and add:
 | Event Registration | `🎟️` | `New Event Registration` |
 | Deployment Request | `🚀` | `New Deployment Request` |
 
-You only need **one copy of the script** per form — just adjust the Script Properties for each.
+You only need **one copy of the script** per form,  adjust the Script Properties for each.
 
 ---
 
